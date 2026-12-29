@@ -1,12 +1,14 @@
 # School data desk
 
+**Live demo: https://min0627.github.io/school-data-desk/**
+
 A demo of a school data system for a fictional school group with a National and an International school. It covers the daily work of a school data officer: keeping records correct, collecting marks, preparing exam entries, watching attendance and reporting to school leaders.
 
 All students, staff and results are invented. The page is not connected to iSAMS, a parent portal or any other live system.
 
 ## Open it
 
-Download `index.html` and open it in a browser. There is nothing to install or build.
+Use the live demo above, or download `index.html` and open it in a browser. There is nothing to install or build.
 
 ## What it does
 
