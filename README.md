@@ -42,5 +42,3 @@ Limits:
 - The accuracy shown on the page is a best case, because it is tested on the same year that set the adjustment.
 - Grade boundaries are samples, not official ones.
 - Check the exam subject codes against the official SPM and Cambridge lists before relying on them.
-
-Built with AI assistance.
